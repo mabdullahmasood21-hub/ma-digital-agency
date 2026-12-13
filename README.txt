@@ -1,28 +1,27 @@
-# M.A. Digital Agency — redesigned website
+M.A. DIGITAL AGENCY — UPDATED WEBSITE
 
-## Included files
-- Seven pages: index.html, about.html, services.html, portfolio.html, pricing.html, faq.html, contact.html
-- Shared stylesheet: style.css
-- Shared JavaScript: script.js
-- Updated MA logo and favicon: favicon.svg
+11 pages: Home, About, Services, Portfolio, Our Process, Testimonials, Pricing, Blog, FAQ, Get a Quote, Contact.
 
-## Design
-Midnight Navy, Electric Blue and White visual identity; responsive layouts; animated hero; hover states; accessible mobile navigation.
+Design: Graphite Black (#17191F), Electric Blue (#087BFF), White (#FFFFFF), card surfaces (#222630). Responsive layouts and mobile navigation are included.
 
-## 12.12 sale prices
-- Starter: PKR 5,000 → PKR 4,000 (save PKR 1,000)
-- Business: PKR 10,000 → PKR 8,000 (save PKR 2,000)
-- Premium: PKR 15,000 → PKR 12,000 (save PKR 3,000)
+Pricing (starting rates, PKR): Basic 3,000; Starter 5,000; Standard 7,500; Business 10,000; Premium 15,000; Enterprise custom quote. Prices are scope-based. Domain, hosting, ad spend, paid tools, extra deliverables and recurring monthly services are separate unless agreed in writing.
 
-## EmailJS
-The original EmailJS Service ID, Template ID and Public Key are retained in script.js. Form field names and template parameter names have been preserved. Please test a real submission after deployment.
+The expired 12.12 sale banner and discount prices have been removed. Existing EmailJS configuration, template parameter names and submission timestamp are retained. Test a real submission after deployment.
 
-## Publish with GitHub + Netlify
-1. Download and extract this ZIP.
-2. Open your GitHub repository.
-3. Upload/replace the files at the repository root. Keep the filenames exactly as shown.
-4. Commit the changes to the branch connected to Netlify (usually `main`).
-5. Netlify will deploy automatically. If not, open Netlify → Deploys → Trigger deploy.
-6. Open the live site and test all seven pages, the mobile menu, WhatsApp link and contact form.
+Contact: +92 335 3367605 | mabdullahmasood21@gmail.com
 
-Do not rename `index.html`. Its browser title is `Home | M.A. Digital Agency`.
+Deploy: Extract this ZIP, upload/replace the website files at the root of your connected GitHub repository, commit the changes, then allow Netlify to publish. Keep all HTML, CSS, JS and favicon files together.
+
+Portfolio samples are illustrative concepts, not claims of completed client work.
+
+Brand update: official user-supplied MA logo added as ma-logo-mark.webp and ma-official-logo.webp. Theme updated to Midnight Indigo with Electric Blue and Cyan accents. Pricing amounts no longer show plus signs; expired 12.12 sale messaging removed.
+
+
+BRAND UPDATE (13 December 2026)
+- Official MA logo refreshed.
+- Website palette: Midnight Slate (#0B1220), deep slate panels, electric blue and white.
+- 12.12 Sale: 20% off through 31 December 2026.
+- Fixed-price packages show discounted starting prices; custom Enterprise quotes receive 20% off the approved quote during the promotion.
+
+
+Brand update: official user-supplied logo applied; midnight navy #020B24 and electric blue palette. 12.12 offer: 20% off listed packages through 31 December 2026. FAQ expanded.

@@ -3,7 +3,7 @@
 const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");
 if(menu&&nav){menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"Close navigation":"Open navigation")});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}));document.addEventListener("keydown",e=>{if(e.key==="Escape"){nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}})}
 document.querySelectorAll("[data-year]").forEach(el=>el.textContent=new Date().getFullYear());
-const select=document.getElementById("packageSelect");if(select){const chosen=new URLSearchParams(location.search).get("package");if(chosen){const option=[...select.options].find(o=>o.text.toLowerCase()===chosen.toLowerCase());if(option)select.value=option.value}}
+const select=document.getElementById("packageSelect");if(select){const chosen=new URLSearchParams(location.search).get("package");if(chosen){const option=[...select.options].find(o=>o.text.toLowerCase()===chosen.toLowerCase() || (chosen.toLowerCase()==="enterprise" && o.text.toLowerCase().includes("enterprise")));if(option)select.value=option.value}}
 const form=document.getElementById("contactForm");
 if(form){
  const status=document.getElementById("formStatus"),button=form.querySelector('button[type="submit"]');

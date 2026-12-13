@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#246cff"/><stop offset="1" stop-color="#07142b"/></linearGradient></defs>
-<rect width="64" height="64" rx="15" fill="url(#g)"/><rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="#75baff" stroke-opacity=".65"/>
-<path d="M10 46V18l11 17 10-17v28M34 46V18h7l11 28h-8l-2-8H33" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087BFF"/><stop offset="1" stop-color="#00C6E8"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="#07101F"/><rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="url(#g)" stroke-width="2"/><path d="M9 46V18l12 17 11-17v28M34 46l11-28h7l8 28h-8l-2-8H39" fill="none" stroke="#F7FAFF" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 51h50" stroke="url(#g)" stroke-width="2.5"/></svg>
