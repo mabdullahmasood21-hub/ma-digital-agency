@@ -56,3 +56,32 @@ body{background:radial-gradient(ellipse at 12% 0%,rgba(8,123,255,.16),transparen
 .price-card .old-price{display:block;color:#91A9CB;font-size:13px;text-decoration:line-through;margin-top:7px}
 .price-card .sale-price{display:block;color:#fff;font:800 31px var(--display);margin-top:0}
 .price-card .sale-saving{display:inline-block;color:#7DE5FF;font-size:10px;letter-spacing:1.2px;font-weight:800;margin:3px 0 6px}
+
+
+/* 12.12 Mega Sale countdown and featured Business package */
+.sale-banner{flex-direction:column;gap:9px;text-align:center}
+.countdown{width:min(100%,560px);margin:8px auto 0;padding:16px 20px 13px;border:1px solid #65a9ff55;border-radius:12px;background:linear-gradient(135deg,#091a35dd,#102e59dd);box-shadow:inset 0 0 28px #087bff18,0 10px 28px #06132955}
+.countdown-title{margin:0 0 12px;color:#d9eaff;font-size:10px;font-weight:800;letter-spacing:2.6px}
+.countdown-units{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:center;gap:clamp(5px,2vw,14px)}
+.countdown-unit{display:flex;min-width:0;flex-direction:column;align-items:center;gap:5px}
+.countdown-unit>span{display:block;width:100%;padding:9px 4px;border:1px solid #3986ff55;border-radius:8px;background:linear-gradient(180deg,#163d70,#0b2344);color:#fff;font:800 clamp(22px,4vw,34px)/1.15 var(--display);font-variant-numeric:tabular-nums;text-shadow:0 0 18px #65a9ff55}
+.countdown-unit>small{color:#a9c9f2;font-size:8px;font-weight:800;letter-spacing:1.2px}
+.countdown-units>b{color:#72b7ff;font:700 22px var(--display);padding-bottom:15px}
+.price-card.popular{border:1.5px solid #65a9ff;background:linear-gradient(155deg,#1a467d,#10294c 72%,#0d203c);box-shadow:0 16px 42px #087bff2b,inset 0 0 30px #087bff12;transform:translateY(-4px)}
+.price-card.popular .popular-label{background:linear-gradient(90deg,#80bdff,#c3e1ff);color:#092044;font-size:9px;font-weight:900;letter-spacing:1.2px;padding:8px 13px}
+.price-card.popular .btn{border-color:#75baff;background:#087bff;color:#fff}
+.price-card.popular .btn:hover{background:#3192ff}
+.sale-ended .sale-banner{display:none}
+.sale-ended .old-price{display:block;margin:8px 0 2px;color:#fff;font:800 27px var(--display);text-decoration:none}
+.sale-ended .sale-price,.sale-ended .sale-saving{display:none}
+@media(max-width:760px){
+ .sale-banner{padding:17px 12px}
+ .countdown{padding:13px 9px 11px}
+ .countdown-units{gap:4px}
+ .countdown-unit>span{padding:9px 1px;font-size:clamp(19px,6vw,27px)}
+ .countdown-unit>small{font-size:7px;letter-spacing:.7px}
+ .countdown-units>b{font-size:17px;padding-bottom:13px}
+ .price-card.popular{transform:none}
+}
+
+.sale-ended-message{font:800 19px var(--display);letter-spacing:2px;color:#d9eaff}
