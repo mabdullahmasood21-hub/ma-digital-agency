@@ -59,6 +59,9 @@ body{background:radial-gradient(ellipse at 12% 0%,rgba(8,123,255,.16),transparen
 
 
 /* 12.12 Mega Sale countdown and featured Business package */
+.home-sale-section{padding-top:44px;padding-bottom:44px;background:linear-gradient(105deg,#073b82,#0759b8 48%,#073b82)}
+.home-sale-section .sale-banner{display:flex;background:transparent;border:0;box-shadow:none}
+
 .sale-banner{flex-direction:column;gap:9px;text-align:center}
 .countdown{width:min(100%,560px);margin:8px auto 0;padding:16px 20px 13px;border:1px solid #65a9ff55;border-radius:12px;background:linear-gradient(135deg,#091a35dd,#102e59dd);box-shadow:inset 0 0 28px #087bff18,0 10px 28px #06132955}
 .countdown-title{margin:0 0 12px;color:#d9eaff;font-size:10px;font-weight:800;letter-spacing:2.6px}
